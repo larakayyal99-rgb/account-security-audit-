@@ -1,0 +1,16 @@
+[
+    {
+        "username": "sara",
+        "role": "admin",
+        "enabled": true,
+        "mfa_enabled": false,
+        "days_since_login": 120
+    },
+    {
+        "username": "anna",
+        "role": "user",
+        "enabled": true,
+        "mfa_enabled": true,
+        "days_since_login": 10
+    }
+]
