@@ -106,4 +106,19 @@ assert findings[1]["issue"] == "Inactive account"
 print("Test 8 passed")
 
 
-print("\nAll 8 tests passed!")
+print("\nAll 9 tests passed!")
+# Test 9 - Invalid JSON
+import json
+
+with TemporaryDirectory() as folder:
+    invalid_file = Path(folder) / "invalid.json"
+    invalid_file.write_text("{invalid", encoding="utf-8")
+
+    try:
+        load_accounts(invalid_file)
+
+    except json.JSONDecodeError:
+        print("Test 9 passed")
+
+    else:
+        raise AssertionError("Expected JSONDecodeError")

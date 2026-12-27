@@ -56,7 +56,7 @@ The project contains eight automated test cases.
 If all tests pass, the terminal will display:
 
 ```text
-All 8 tests passed!
+All 9 tests passed!
 ```
 
 ## Error Handling
