@@ -103,6 +103,9 @@ def main():
     findings = analyze_accounts(users)
 
     print("\n===== SECURITY AUDIT REPORT =====")
+    print("Checks performed:")
+    print("- Admin without MFA")
+    print("- Inactive accounts over 90 days")
     print(f"Accounts checked: {len(users)}")
     print(f"Security findings: {len(findings)}")
 
