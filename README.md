@@ -26,7 +26,6 @@ The program performs two security checks.
 - `accounts.json` – Contains simulated user account data.
 - `test_main.py` – Contains automated tests.
 - `README.md` – Explains the project and how to run it.
-- `report.docx` – Contains the individual project report.
 
 ## Requirements
 
@@ -51,7 +50,7 @@ Run the following command:
 python test_main.py
 ```
 
-The project contains eight automated test cases.
+The project contains nine automated test cases.
 
 If all tests pass, the terminal will display:
 
